@@ -1,0 +1,6 @@
+@Wize_HostAddress = http://localhost:5271
+
+GET {{Wize_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
